@@ -1,0 +1,104 @@
+Archer BE670 : https://emulator.tp-link.com/BE670v1/index.html
+Archer BE3500 : https://emulator.tp-link.com/BE3500/index.html
+Archer BE11000 Pro : https://emulator.tp-link.com/BE11000 Pro/index.html
+Archer BE700 Pro : https://emulator.tp-link.com/BE700 Pro/index.html
+Archer BE3200 : https://emulator.tp-link.com/BE3200USW/index.html
+Archer BE4800 : https://emulator.tp-link.com/Archer BE4800(USW)1.60_ipf_simulator/index.html
+Archer AX6000 : https://emulator.tp-link.com/ax6000_us_v1/index.html
+Archer AX50 : https://emulator.tp-link.com/ax50-us-v1/index.html
+Archer C3150 : https://emulator.tp-link.com/Archer_C3150V1_simulator/index.htm
+Archer C2600 : https://emulator.tp-link.com/C2600_Emulator/index.html
+Archer C90 : https://emulator.tp-link.com/archer-c90-us-v6/index.html
+Archer A9 : https://emulator.tp-link.com/a9v6/index.html
+TL-WR700N : https://emulator.tp-link.com/TL-WR700N/Index.htm
+Archer C6 : https://emulator.tp-link.com/c6-us-v2/index.html
+Touch P5 : https://emulator.tp-link.com/Touch-P5_Emulator/index.html
+Archer A5 : https://emulator.tp-link.com/a5-us-v5/Emulator/index.htm
+Archer C900 : https://emulator.tp-link.com/ArcherC900v1/index.html
+TL-WR743ND : https://emulator.tp-link.com/TL-WR743ND/Index.htm
+TL-WR710N : https://emulator.tp-link.com/TL-WR710N/Index.htm
+TL-WR1043N : https://emulator.tp-link.com/emulator_1043v5/index.html
+TL-WR702N : https://emulator.tp-link.com/TL-WR702N/Index.htm
+Archer C5200 : https://emulator.tp-link.com/C5400_emulator/index.html
+Archer C3000 : https://emulator.tp-link.com/Archer_C3200_V1_160712/index.htm
+Archer A2300 : https://emulator.tp-link.com/ArcherC2300V1(US)_Simulator/index.html
+RE603X : https://emulator.tp-link.com/RE605/index.html
+RE750C : https://emulator.tp-link.com/RE750C_v4.6_emulator/index.html
+RE580D : https://emulator.tp-link.com/RE580D_emulator/index.html
+RE400 : https://emulator.tp-link.com/RE450(EU)1.0/webpages_v1/index.html
+RE355 : https://emulator.tp-link.com/RE355(EU)_Emulator/index.html
+RE360 : https://emulator.tp-link.com/RE360v1-Emulator/RE/index.html
+TL-WA855RE : https://emulator.tp-link.com/WA855REv5Emulator/index.html
+RE350 : https://emulator.tp-link.com/Emulator_RE350_V1/index.html
+RE210 : https://emulator.tp-link.com/Re210_v1/userRpm/Index.htm
+TL-WA854RE : https://emulator.tp-link.com/TL-WA854RE(EU)%202.0_Emulator/index.html
+TL-WA730RE : https://emulator.tp-link.com/TL-WA730RE_2.0/Index.htm
+TL-MR3020 : https://emulator.tp-link.com/TL-MR3020/index.htm
+TL-WPA8630P KIT : https://emulator.tp-link.com/TL-WPA8630/index.htm
+TL-WPA7510 KIT : https://emulator.tp-link.com/TL-WPA7510-new/index.htm
+TL-WPA4220 KIT : https://emulator.tp-link.com/TL-WPA4220/index.htm
+TL-WPA7617 : https://emulator.tp-link.com/tl-wpa7617-kit-us-1.0/index.html
+TL-WPA7517 KIT : https://emulator.tp-link.com/tl-wpa7517-kit-us-1.0/index.html
+TL-WPA4220 : https://emulator.tp-link.com/TL-WPA4220/index.htm
+AP500 : https://emulator.tp-link.com/AP500_v1_emulator/index.html
+AP300 : https://emulator.tp-link.com/ap300_simulator/index.html
+TL-WA901N : https://emulator.tp-link.com/EMULATOR_wa901nv6_eu/userRpm/LoginRpm.htm
+TL-WA701ND : https://emulator.tp-link.com/TL-WA701ND/Index.htm
+CR1900 : https://emulator.tp-link.com/CableSimulator__CR1900_V1_Apr-18_16-22-14/index.htm
+Archer CR500 : https://emulator.tp-link.com/CableSimulator_Archer_CR500/index.htm
+TC-W7960 : https://emulator.tp-link.com/CableSimulator_TC-W7960_ver1.2/index.htm
+TC-7620 : https://emulator.tp-link.com/CableSimulator__TC-7620_V2_Apr-19_13-53-30/index.htm
+TC7650 : https://emulator.tp-link.com/CableSimulator__TC7650_V1_Apr-18_16-34-57/index.htm
+EAP610-Outdoor : https://emulator.tp-link.com/eap_emulator_610_outdoor_v1/index.html
+TL-SG2424 : https://emulator.tp-link.com/TL-SG2424/Index.htm
+T1700G-28TQ : https://emulator.tp-link.com/T1700G-28TQ(UN)1.0_Emulator/Index.htm
+T1600G-52PS : https://emulator.tp-link.com/T1600G-52PS(UN)3.0/index.html
+T1500-28PCT : https://emulator.tp-link.com/Emulator_T1500-28PCT(UN)3.0/index.html
+T1500G-10PS : https://emulator.tp-link.com/Emulator_T1500G-10PS(UN)2.0/index.html
+TL-SG3424P : https://emulator.tp-link.com/TL-SG3424P/Index.htm
+InSight S485PI : https://emulator.tp-link.com/InSight S485PI(UN)_Emulator/index.html
+InSight S385PI : https://emulator.tp-link.com/dist/index.html
+InSight S345 : https://emulator.tp-link.com/insight S345 v1.6/index.html
+InSight S385 : https://emulator.tp-link.com/insight S385 v1.6/index.html
+InSight S445 : https://emulator.tp-link.com/insight S445 v1.6/index.html
+InSight S485 : https://emulator.tp-link.com/insight S485 v1.6/index.html
+TL-ER604W : https://emulator.tp-link.com/TL-ER604W/userRpm/Index.htm
+TL-ER6020 : https://emulator.tp-link.com/6020/index.html
+VIGI NVR1008H-8MP : https://emulator.tp-link.com/vigi-nvr/index.html
+VIGI NVR2016H-16MP : https://emulator.tp-link.com/VIGI NVR2016H-16MP(UN)_V2_Emulator/index.html
+VIGI NK8MP-T6425-2T : https://emulator.tp-link.com/VIGI C445/index.html
+CPE610 : https://emulator.tp-link.com/CPE610_1.0_Emulator/index.html
+CPE210 : https://emulator.tp-link.com/210_171117/index.html
+TL-WA7510N : https://emulator.tp-link.com/TL-WA7510N/index.htm
+TL-WA7210N : https://emulator.tp-link.com/TL-WA7210N_V2/Index.htm
+T2600G-28SQ : https://emulator.tp-link.com/T2600G-28SQ(UN)1.0_Emulator-new/index.html
+T2600G-18TS : https://emulator.tp-link.com/T2600G-28TS_2.0/index.html
+T1600G-18TS : https://emulator.tp-link.com/T1600G-18TS(UN)_2.0_Emulator/index.html
+TL-SG3424 : https://emulator.tp-link.com/TL-SG3424/Index.htm
+T3700G-28TQ : https://emulator.tp-link.com/T3700G-28TQ/Index.htm
+TL-WA7510N : https://emulator.tp-link.com/TL-WA7510N/index.htm
+TL-WA7210N : https://emulator.tp-link.com/TL-WA7210N_V2/Index.htm
+CPE610 : https://emulator.tp-link.com/CPE610_1.0_Emulator/index.html
+CPE210 : https://emulator.tp-link.com/210_171117/index.html
+HC220-G5 : https://emulator.tp-link.com/HC220-G5(1-pack)(US1) 1.6/index.htm
+HB810 : https://emulator.tp-link.com/HB810_Emulator/Emulator/index.htm
+HC220-G5 : https://emulator.tp-link.com/HC220-G5(1-pack)(US1) 1.6/index.htm
+XGB835v : https://emulator.tp-link.com/XGB835v-Emulator/index.htm
+XGB430v Pro : https://emulator.tp-link.com/XGB430v_Emulator/index.htm
+XGZ030 : https://emulator.tp-link.com/XGZ030 1.6_Emulator/Emulator/index.htm
+XZ000-G6 : https://emulator.tp-link.com/XZ000-G6(UN)1.6_Emulator/index.htm
+Archer D9 : https://emulator.tp-link.com/Archer-D9_Emulator/index.htm
+Archer D7 : https://emulator.tp-link.com/D7emulator/web/index.htm
+Archer D5 : https://emulator.tp-link.com/Archer_D5_v2_Emulator/Web/index.htm
+Archer D2 : https://emulator.tp-link.com/D2emulator/web/index.htm
+TD-W8980 : https://emulator.tp-link.com/TD-W8980/index.htm
+TD-W8960N : https://emulator.tp-link.com/TD-W8960N(UN).V6.0_Emulator/login.html
+TD-W8951ND : https://emulator.tp-link.com/TD-8951ND(UN)/rpSys.html
+T3700G-28TQ : https://emulator.tp-link.com/T3700G-28TQ/Index.htm
+TL-SG3424 : https://emulator.tp-link.com/TL-SG3424/Index.htm
+TD-W8960N : https://emulator.tp-link.com/TD-W8960N(UN).V6.0_Emulator/login.html
+TD-W8951ND : https://emulator.tp-link.com/TD-8951ND(UN)/rpSys.html
+TL-WPA4220 KIT : https://emulator.tp-link.com/TL-WPA4220/index.htm
+CPE210 : https://emulator.tp-link.com/210_171117/index.html
+TL-WA7510N : https://emulator.tp-link.com/TL-WA7510N/index.htm
+TL-WA7210N : https://emulator.tp-link.com/TL-WA7210N_V2/Index.htm
